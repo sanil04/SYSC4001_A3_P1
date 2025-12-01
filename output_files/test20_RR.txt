@@ -1,0 +1,78 @@
++------------------------------------------------+
+|Time of Transition |PID | Old State | New State |
++------------------------------------------------+
+|                 0 |100 |       NEW |     READY |
+|                 0 |100 |     READY |   RUNNING |
+|                50 |  1 |       NEW |     READY |
+|               100 |100 |   RUNNING |     READY |
+|               100 | 50 |       NEW |     READY |
+|               100 | 51 |       NEW |     READY |
+|               100 | 51 |     READY |   RUNNING |
+|               110 | 51 |   RUNNING |   WAITING |
+|               110 | 50 |     READY |   RUNNING |
+|               120 | 50 |   RUNNING |   WAITING |
+|               120 | 51 |   WAITING |     READY |
+|               120 | 51 |     READY |   RUNNING |
+|               130 | 51 |   RUNNING |   WAITING |
+|               130 | 50 |   WAITING |     READY |
+|               130 | 50 |     READY |   RUNNING |
+|               140 | 50 |   RUNNING |   WAITING |
+|               140 | 51 |   WAITING |     READY |
+|               140 | 51 |     READY |   RUNNING |
+|               150 | 51 |   RUNNING |   WAITING |
+|               150 | 50 |   WAITING |     READY |
+|               150 | 50 |     READY |   RUNNING |
+|               160 | 50 |   RUNNING |   WAITING |
+|               160 | 51 |   WAITING |     READY |
+|               160 | 51 |     READY |   RUNNING |
+|               170 | 51 |   RUNNING |   WAITING |
+|               170 | 50 |   WAITING |     READY |
+|               170 | 50 |     READY |   RUNNING |
+|               180 | 50 |   RUNNING |   WAITING |
+|               180 | 51 |   WAITING |     READY |
+|               180 | 51 |     READY |   RUNNING |
+|               190 | 51 |   RUNNING |   WAITING |
+|               190 | 50 |   WAITING |     READY |
+|               190 | 50 |     READY |   RUNNING |
+|               200 | 50 |   RUNNING |   WAITING |
+|               200 | 51 |   WAITING |     READY |
+|               200 | 51 |     READY |   RUNNING |
+|               210 | 51 |   RUNNING |   WAITING |
+|               210 | 50 |   WAITING |     READY |
+|               210 | 50 |     READY |   RUNNING |
+|               220 | 50 |   RUNNING |   WAITING |
+|               220 | 51 |   WAITING |     READY |
+|               220 | 51 |     READY |   RUNNING |
+|               230 | 51 |   RUNNING |   WAITING |
+|               230 | 50 |   WAITING |     READY |
+|               230 | 50 |     READY |   RUNNING |
+|               240 | 50 |   RUNNING |   WAITING |
+|               240 | 51 |   WAITING |     READY |
+|               240 | 51 |     READY |   RUNNING |
+|               250 | 51 |   RUNNING |   WAITING |
+|               250 | 50 |   WAITING |     READY |
+|               250 | 50 |     READY |   RUNNING |
+|               260 | 50 |   RUNNING |   WAITING |
+|               260 | 51 |   WAITING |     READY |
+|               260 | 51 |     READY |   RUNNING |
+|               270 | 51 |   RUNNING |   WAITING |
+|               270 | 50 |   WAITING |     READY |
+|               270 | 50 |     READY |   RUNNING |
+|               280 | 50 |   RUNNING |   WAITING |
+|               280 | 51 |   WAITING |     READY |
+|               280 | 51 |     READY |   RUNNING |
+|               290 | 51 |   RUNNING |TERMINATED |
+|               290 | 50 |   WAITING |     READY |
+|               290 | 50 |     READY |   RUNNING |
+|               300 | 50 |   RUNNING |TERMINATED |
+|               300 |100 |     READY |   RUNNING |
+|               400 |100 |   RUNNING |     READY |
+|               400 |100 |     READY |   RUNNING |
+|               500 |100 |   RUNNING |     READY |
+|               500 |100 |     READY |   RUNNING |
+|               600 |100 |   RUNNING |     READY |
+|               600 |100 |     READY |   RUNNING |
+|               700 |100 |   RUNNING |TERMINATED |
+|               700 |  1 |     READY |   RUNNING |
+|               750 |  1 |   RUNNING |TERMINATED |
++------------------------------------------------+
